@@ -2,6 +2,8 @@
 
 Disquería online de CDs de rock nacional, hecha con **ASP.NET Core MVC (.NET 8)**, **Entity Framework Core** y **SQL Server**.
 
+🔗 **Ver online:** http://borgodiscos.runasp.net
+
 Empezó como trabajo práctico de la carrera de Analista en Sistemas (ORT) y la fui convirtiendo en un proyecto de portfolio: rediseño completo, seguridad en el login y un panel de administración.
 
 > 📸 _Agregar capturas acá: inicio, catálogo, detalle de disco, carrito y panel de administración._
@@ -41,10 +43,19 @@ Requisitos: Visual Studio 2022 con la carga de trabajo **Desarrollo de ASP.NET y
    ```
    Update-Database
    ```
-3. Ejecutar con **F5**.
-4. Entrar con el administrador inicial que está en `appsettings.Development.json` (`admin@borgo.com` / `Borgo2026!`), crear un género desde *Administración → Géneros* y cargar discos.
+3. Definir el administrador inicial con *User Secrets*, para que la clave nunca quede en el repositorio. Clic derecho en el proyecto → **Administrar secretos de usuario** y pegar:
+   ```json
+   {
+     "AdminInicial": {
+       "Email": "tu-email",
+       "Contrasena": "tu-clave"
+     }
+   }
+   ```
+4. Ejecutar con **F5**.
+5. Entrar con ese usuario, crear un género desde *Administración → Géneros* y cargar discos.
 
-> El usuario administrador inicial solo se crea si la base todavía no tiene ningún administrador. En un entorno real, esos datos no deberían estar en el repositorio: se configuran con *User Secrets* o variables de entorno.
+> El usuario administrador inicial solo se crea si la base todavía no tiene ningún administrador. En producción, esos datos se configuran con variables de entorno.
 
 ## Estructura
 
@@ -60,7 +71,6 @@ wwwroot/css/   Estilos del sitio
 
 ## Próximos pasos
 
-- Publicarlo online con una base de datos en la nube.
 - Subir las tapas como archivos en lugar de usar URLs.
 - Estados de pedido (pendiente, enviado, entregado) gestionados desde el panel.
 - Tests automatizados de los controladores.
