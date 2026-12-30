@@ -6,7 +6,20 @@ Disquería online de CDs de rock nacional, hecha con **ASP.NET Core MVC (.NET 8)
 
 Empezó como trabajo práctico de la carrera de Analista en Sistemas (ORT) y la fui convirtiendo en un proyecto de portfolio: rediseño completo, seguridad en el login y un panel de administración.
 
-> 📸 _Agregar capturas acá: inicio, catálogo, detalle de disco, carrito y panel de administración._
+Inicio
+<img width="1891" height="883" alt="image" src="https://github.com/user-attachments/assets/b82a7ab2-abcf-4abe-82db-bc5c6cab5988" />
+<img width="1886" height="873" alt="image" src="https://github.com/user-attachments/assets/8a1cb803-2ce2-45a4-93fd-8d6a042455e3" />
+<img width="1892" height="872" alt="image" src="https://github.com/user-attachments/assets/644f6d8d-333c-4b7a-926f-ceaa43cf1575" />
+
+Catálogo
+<img width="1893" height="885" alt="image" src="https://github.com/user-attachments/assets/8ab3c079-3fa2-46e8-95a4-6d94ec18411b" />
+
+Detalle de disco
+<img width="1891" height="902" alt="image" src="https://github.com/user-attachments/assets/46dc3f1b-3ae7-4622-8147-91b255bfdd7c" />
+En este caso, se dejo la cantidad de unidades disponibles para poder probar el sistema.
+
+Carrito
+<img width="1881" height="887" alt="image" src="https://github.com/user-attachments/assets/48e6a481-c7a6-41da-9c27-485f55bbb971" />
 
 ## Qué se puede hacer
 
