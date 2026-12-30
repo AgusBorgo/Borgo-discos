@@ -2,7 +2,7 @@
 
 Disquería online de CDs de rock nacional, hecha con **ASP.NET Core MVC (.NET 8)**, **Entity Framework Core** y **SQL Server**.
 
-🔗 **Ver online:** http://borgodiscos.runasp.net
+🔗 **Ver online:** https://borgodiscos.runasp.net
 
 Empezó como trabajo práctico de la carrera de Analista en Sistemas (ORT) y la fui convirtiendo en un proyecto de portfolio: rediseño completo, seguridad en el login y un panel de administración.
 
